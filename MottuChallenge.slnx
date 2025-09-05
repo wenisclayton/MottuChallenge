@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="CORRECOES_RABBITMQ.md" />
+    <File Path="docker-compose.yml" />
+    <File Path="IMPLEMENTACAO_COMPLETA.md" />
+    <File Path="IMPLEMENTACAO_DIFERENCIAIS.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/MottuChallenge.API/MottuChallenge.API.csproj" />
+    <Project Path="src/MottuChallenge.Application/MottuChallenge.Application.csproj" />
+    <Project Path="src/MottuChallenge.Domain/MottuChallenge.Domain.csproj" />
+    <Project Path="src/MottuChallenge.Infrastructure/MottuChallenge.Infrastructure.csproj" />
+    <Project Path="src/MottuChallenge.Worker/MottuChallenge.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MottuChallenge.IntegrationTests/MottuChallenge.IntegrationTests.csproj" />
+    <Project Path="tests/MottuChallenge.UnitTests/MottuChallenge.UnitTests.csproj" />
+  </Folder>
+</Solution>
